@@ -4,4 +4,7 @@ This is accomplished through a [CustomLocationExpander](https://github.com/HBSTe
 
 This adjustment is reverse compatible with standard View routing. 
 
+New Route paths will find Views under
+/Features/{ControllerName}/{ActionName}.cshtml
 
+There are some other hard-coded paths, and you can customize as you wish.  Many of the Views in my solution are hard-coded to ensure functionality regardless of usage of feature folder path expander.
