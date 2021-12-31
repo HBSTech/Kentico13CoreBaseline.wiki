@@ -1,1 +1,1 @@
-* [Baseline Introduction](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Kentico-Xperience-13-Core-Baseline---Revised)
+* [Baseline Introduction](https://github.com/HBSTech/Kentico13CoreBaseline/wiki)
