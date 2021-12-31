@@ -1,1 +1,1 @@
-Page Types
+  (Home, Header, Footer, Navigation, Basic Page, File, Folder, Product, Tab, Tab Parent, Search, ShareableContent)
