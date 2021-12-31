@@ -1,0 +1,3 @@
+
+		-FluentValidation
+		-XperienceCommunity.Localizer
