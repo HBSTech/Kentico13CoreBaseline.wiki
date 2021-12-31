@@ -3,7 +3,6 @@
   * [Solution architecture](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Solution-architecture)
   * [PTVC](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Page-Template---View-Component)
   * [Interface Model Implementation Map](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Interface---Model---Implementation---Map)
-](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Interface---Model---Implementation---Map)
   * [Cache Dependency Building and Async](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Caching,-Cache-Dependencies,-Async)
   * [Post Redirect Get](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/PRG-(Post-Redirect-Get))
 * [Site Features](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Site-Features)
