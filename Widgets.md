@@ -1,1 +1,1 @@
-Widgets
+         (Image, Partial Widget Page, Containered Rich Text, Static Text, Shareable Content)
