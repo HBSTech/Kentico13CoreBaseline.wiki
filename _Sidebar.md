@@ -2,7 +2,7 @@
 * [Design Patterns](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Design-Patterns)
   * [Solution architecture](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Solution-architecture)
   * [PTVC](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Page-Template---View-Component)
-  * [Interface Model Implementation Map
+  * [Interface Model Implementation Map](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Interface---Model---Implementation---Map)
 ](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Interface---Model---Implementation---Map)
   * [Cache Dependency Building and Async](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Caching,-Cache-Dependencies,-Async)
   * [Post Redirect Get](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/PRG-(Post-Redirect-Get))
@@ -13,18 +13,13 @@
   * [Navigation Redirection](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Navigation-Redirection)
   * [Breadcrumb](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Breadcrumb)
   * [Page Types](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Page-Types)
-        (Home, Header, Footer, Navigation, Basic Page, File, Folder, Product, Tab, Tab Parent, Search, ShareableContent)
   * [Partial Widget Page / ShareableContent](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Partial-Widget-Page---ShareableContent)
-		-Partial Widget Page
   * [Widgets](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Widgets)
-         (Image, Partial Widget Page, Containered Rich Text, Static Text, Shareable Content)
   * [Account Management](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Account-Management)
-               (Login/Logout, Register w/ email conformation, reset password, my account, change password, mention settings too)
   * [Ecommerce Ready](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Ecommerce-Ready)
   * [Error Pages](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Error-Pages)
   * [Sitemap](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Sitemap)
   * [Redirection](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Redirection)
-		
   * [Form Bootstrapification](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Form-Bootstrapification)
   * [Bundling css/javascript + Gzip](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Bundling-css-javascript---Gzip)
   * [Bootstrap and Containers](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Bootstrap-and-Containers)
