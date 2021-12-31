@@ -15,3 +15,6 @@ The revised Baseline is largely the same features as the original baseline, howe
 
 # Upgrading from previous Baseline 13
 Most features are like-for-like, however the revamp was quite extensive, so unless you really want to spend some time refactoring an existing KX 13 baseline to the new revision, I would recommend maybe waiting for Odyssey or take things bit by bit.
+
+# Incorporating Features
+Feel free to leverage any part of this Baseline site for your own projects, most of the items in here you can selectively incorporate fairly easily, especially the Interfaces / Implementation pieces.
