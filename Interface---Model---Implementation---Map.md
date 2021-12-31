@@ -1,0 +1,2 @@
+-MVCCaching
+		-Automapper
