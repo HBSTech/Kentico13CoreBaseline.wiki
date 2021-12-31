@@ -1,1 +1,1 @@
-Partial Widget Page / ShareableContent
+-Partial Widget Page
