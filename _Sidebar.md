@@ -27,7 +27,6 @@
 
 [Code Features]()
  * [Dependency Injection](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Dependency-Injection)
- * [Account Management / Authorization](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Account-Management---Authorization)
  * [Localization](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Localization)
  * [Form Validation](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Form-Validation)
  * [Custom Vary-by-Header Caching](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Custom-Vary-by-Header-Caching)
