@@ -20,6 +20,7 @@
  * [Ecommerce Ready](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Ecommerce-Ready)
  * [Error Pages](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Error-Pages)
  * [Sitemap](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Sitemap)
+ * [Robots.txt](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Robots.txt)
  * [Form Bootstrapification](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Form-Bootstrapification)
  * [Bundling css/javascript + Gzip](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Bundling-css-javascript---Gzip)
  * [Bootstrap and Containers](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Bootstrap-and-Containers)
