@@ -13,7 +13,6 @@
  * [Page Builder Header/Footer](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Page-Builder-Header-Footer)
  * [SEO Meta Data](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/SEO-Meta-Data)
  * [Navigation Redirection](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Navigation-Redirection)
- * [Breadcrumb](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Breadcrumb)
  * [Page Types](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Page-Types)
  * [Partial Widget Page / ShareableContent](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Partial-Widget-Page---ShareableContent)
  * [Widgets](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Widgets)
