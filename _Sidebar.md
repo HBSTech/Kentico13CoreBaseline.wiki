@@ -39,5 +39,6 @@
  * [Services](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Services)
 
 [Other Tools/Features](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Other-Tools-Features)
+ * [Froala Editor Configuration](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Froala-Configuration)
  * [XperienceCommunity.PageBuilderTagHelpers](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/XperienceCommunity.PageBuilderTagHelpers)
  * [RelationshipsExtended](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/RelationshipsExtended)
