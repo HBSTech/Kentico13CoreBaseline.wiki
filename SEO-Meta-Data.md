@@ -12,4 +12,4 @@ For the default page-meta-data is generated from...
 * **Description**: from DocumentCustomData["MetaData_Description"] followed by the DocumentPageDescription
 * **Title**: from DocumentCustomData["MetaData_Title"] followed by the DocumentPageTitle and then DocumentName
 
-These DocumentCustomData fields are found by inheriting the `Generic.BaseInheritedPage`
+These DocumentCustomData fields are found by inheriting the `Generic.BaseInheritedPage`, and are generated using Sean's [XperienceCommunity.PageCustomDataControlExtender](https://github.com/wiredviews/xperience-page-custom-data-control-extender).
