@@ -26,6 +26,7 @@
  * [Bootstrap and Containers](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Bootstrap-and-Containers)
 
 [Code Features]()
+ * [TreeNode.ToPageIdentity() Extension](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/TreeNode.ToPageIdentity()-Extension)
  * [Dependency Injection](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Dependency-Injection)
  * [Localization](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Localization)
  * [Form Validation](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Form-Validation)
