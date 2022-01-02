@@ -32,6 +32,7 @@
  * [Custom Vary-by-Header Caching](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Custom-Vary-by-Header-Caching)
  * [Authorization](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Authorization)
  * [NodeCustomData / DocumentCustomData](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/NodeCustomData---DocumentCustomData)
+ * [XperienceCommunity.QueryExtensions](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/XperienceCommunity.QueryExtensions)
 
 [Default Libraries](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Default-Libraries)
  * [Repositories](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Repositories)
