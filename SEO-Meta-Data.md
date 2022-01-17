@@ -7,9 +7,9 @@ The Baseline has a `<vc:page-meta-data />` and `<vc:manual-page-meta-data/>` vie
 `<vc:manual-page-meta-data meta-data=@PageMetaData />` takes a `PageMetaData` properties class so you can specify everything yourself.
 
 For the default page-meta-data is generated from...
-* **Thumbnail**: from the DocumentCustomData["MetaData_ThumbnailSmall"]
-* **Keywords**: from DocumentCustomData["MetaData_Keywords"] followed by the DocumentPageKeywords
-* **Description**: from DocumentCustomData["MetaData_Description"] followed by the DocumentPageDescription
-* **Title**: from DocumentCustomData["MetaData_Title"] followed by the DocumentPageTitle and then DocumentName
+* **Thumbnail**: from the `DocumentCustomData["MetaData_ThumbnailSmall"]`
+* **Keywords**: from `DocumentCustomData["MetaData_Keywords"]` followed by the DocumentPageKeywords
+* **Description**: from `DocumentCustomData["MetaData_Description"]` followed by the DocumentPageDescription
+* **Title**: from `DocumentCustomData["MetaData_Title"]` followed by the DocumentPageTitle and then DocumentName
 
 These DocumentCustomData fields are found by inheriting the `Generic.BaseInheritedPage`, and are generated using Sean's [XperienceCommunity.PageCustomDataControlExtender](https://github.com/wiredviews/xperience-page-custom-data-control-extender).
