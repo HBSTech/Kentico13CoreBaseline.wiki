@@ -6,4 +6,4 @@
 
 # Feature Specific Services
 * **[IUserService](https://github.com/HBSTech/Kentico13CoreBaseline/blob/master/MVC/MVC.Libraries/Services/Interfaces/IUserService.cs)**: Methods used in the Account features.
-* **[IViewComponentTempDataService](https://github.com/HBSTech/Kentico13CoreBaseline/blob/master/MVC/MVC.Libraries/Services/Interfaces/IViewComponentTempDataService.cs)**: Use in ModelState rehydration in `Post-RedirectGet` architecture, used in the `<vc:import-model-state/>` view component.
+* **[IModelStateService](https://github.com/HBSTech/Kentico13CoreBaseline/blob/master/MVC/MVC.Libraries/Services/Interfaces/IModelStateService.cs)**: Use in ModelState / ViewModel rehydration in `Post-RedirectGet` architecture, used in the `<vc:import-model-state/>` view component.
