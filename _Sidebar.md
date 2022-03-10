@@ -17,6 +17,7 @@
  * [Partial Widget Page / ShareableContent](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Partial-Widget-Page---ShareableContent)
  * [Widgets](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Widgets)
  * [Account Management](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Account-Management)
+ * [External Authentication/Two Factor Authentication](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/External-Authentication-Two-Factor-Authentication)
  * [Ecommerce Ready](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Ecommerce-Ready)
  * [Error Pages](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Error-Pages)
  * [Sitemap](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Sitemap)
