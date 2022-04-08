@@ -7,6 +7,7 @@
  * [Interface Model Implementation Map](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Interface---Model---Implementation---Map)
  * [Cache Dependency Building and Async](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Caching,-Cache-Dependencies,-Async)
  * [Post Redirect Get](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/PRG-(Post-Redirect-Get))
+ * [Front End Asset (CSS/JS Parsing](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Front-End-Assets-(CSS-JS-Parsing))
 
 [Site Features](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Site-Features)
  * [Navigation](https://github.com/HBSTech/Kentico13CoreBaseline/wiki/Navigation)
