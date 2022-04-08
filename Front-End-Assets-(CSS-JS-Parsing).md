@@ -34,6 +34,21 @@ the `package.json` file contains the Node.js configuration, including the packag
 
 **production** sets the NODE_ENV to production and runs the Gulp Build Task.  This should be called via "npm run production" on build operations.  Production does not include map files.
 
+If using Azure DevOps Pipelines, add this to your MVC Build pipeline to install and run the command:
+```
+- task: Npm@1
+  displayName: NPM Install
+  inputs:
+    command: 'install'
+    workingDir: '$(System.DefaultWorkingDirectory)/MVC/MVC'
+- task: Npm@1
+  displayName: NPM run Gulp build
+  inputs:
+    command: 'custom'
+    workingDir: '$(System.DefaultWorkingDirectory)/MVC/MVC'
+    customCommand: 'run production'
+```
+
 ## WebPack Configs and tsconfig.json
 For configuring Typescript / React, we leveraged WebPack.  Typescript usually requires a tsconfig.json file to tell your IDE (such as VSCode or Visual Studio) where to look for Typescript definitions and such.  The Baseline version is set to look for any Typescript files in the FrontEndDev/typescript and FrontEndDev/react folders.
 
