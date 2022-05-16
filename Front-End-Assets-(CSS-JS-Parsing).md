@@ -57,3 +57,7 @@ The Webpack compilation takes a webpack.config.js file that tells Webpack how to
 Each webpack file defines the entry point (the file that uses your React/Typescript), and an output.  It is set to automatically create .map files as well.  It does not minify or do any other operation as the other Gulp operations handle this.
 
 If you wish to learn more about React/Typescript, please also see [Trevor's Typescript-React Baseline](https://github.com/KenticoDevTrev/Typescript-React-Baseline).
+
+## Typescript Build Error
+Some users have reported seeing typescript errors on build.  If you see this, please install the [`Microsoft.TypeScript.MSBuild`](https://www.nuget.org/packages/Microsoft.TypeScript.MSBuild/) nuget package on the MVC Project.
+ 
